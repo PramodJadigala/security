@@ -1,0 +1,42 @@
+2026-07-24 23:26:51,358 : com.pj.secureEcom.SecureEcomApplication  INFO --> Starting SecureEcomApplication using Java 21.0.11 with PID 29224 (D:\Maven Projects\secureEcom\target\classes started by baldh in D:\Maven Projects\secureEcom) : logStarting :  
+ 2026-07-24 23:26:51,362 : com.pj.secureEcom.SecureEcomApplication  INFO --> No active profile set, falling back to 1 default profile: "default" : logStartupProfileInfo :  
+ 2026-07-24 23:26:51,417 : org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor  INFO --> Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable : log :  
+ 2026-07-24 23:26:51,417 : org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor  INFO --> For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG' : log :  
+ 2026-07-24 23:26:52,144 : org.springframework.data.repository.config.RepositoryConfigurationDelegate  INFO --> Bootstrapping Spring Data JPA repositories in DEFAULT mode. : registerRepositoriesIn :  
+ 2026-07-24 23:26:52,195 : org.springframework.data.repository.config.RepositoryConfigurationDelegate  INFO --> Finished Spring Data repository scanning in 39 ms. Found 1 JPA repository interface. : registerRepositoriesIn :  
+ 2026-07-24 23:26:52,923 : org.springframework.boot.tomcat.TomcatWebServer  INFO --> Tomcat initialized with port 8080 (http) : initialize :  
+ 2026-07-24 23:26:52,941 : org.apache.catalina.core.StandardService  INFO --> Starting service [Tomcat] : log :  
+ 2026-07-24 23:26:52,941 : org.apache.catalina.core.StandardEngine  INFO --> Starting Servlet engine: [Apache Tomcat/11.0.22] : log :  
+ 2026-07-24 23:26:52,988 : org.springframework.boot.web.context.servlet.WebApplicationContextInitializer  INFO --> Root WebApplicationContext: initialization completed in 1570 ms : prepareWebApplicationContext :  
+ 2026-07-24 23:26:53,183 : com.zaxxer.hikari.HikariDataSource  INFO --> HikariPool-1 - Starting... : getConnection :  
+ 2026-07-24 23:26:53,548 : com.zaxxer.hikari.pool.HikariPool  INFO --> HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@18d3f56b : checkFailFast :  
+ 2026-07-24 23:26:53,550 : com.zaxxer.hikari.HikariDataSource  INFO --> HikariPool-1 - Start completed. : getConnection :  
+ 2026-07-24 23:26:53,592 : org.hibernate.orm.jpa  INFO --> HHH008540: Processing PersistenceUnitInfo [name: default] : logPersistenceUnitInformation :  
+ 2026-07-24 23:26:53,654 : org.hibernate.orm.core  INFO --> HHH000001: Hibernate ORM core version 7.2.19.Final : logVersion :  
+ 2026-07-24 23:26:54,200 : org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo  INFO --> No LoadTimeWeaver setup: ignoring JPA class transformer : addTransformer :  
+ 2026-07-24 23:26:54,317 : org.hibernate.orm.connections.pooling  INFO --> HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/jdbclearning]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.33
+	Default catalog/schema: jdbclearning/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown : logConnectionInfo :  
+ 2026-07-24 23:26:55,095 : org.hibernate.orm.core  INFO --> HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration) : initiateService :  
+ 2026-07-24 23:26:55,101 : org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean  INFO --> Initialized JPA EntityManagerFactory for persistence unit 'default' : buildNativeEntityManagerFactory :  
+ 2026-07-24 23:26:55,196 : org.springframework.data.jpa.repository.query.QueryEnhancerFactories  INFO --> Hibernate is in classpath; If applicable, HQL parser will be used. : <clinit> :  
+ 2026-07-24 23:26:55,401 : org.springframework.security.config.annotation.authentication.configuration.InitializeAuthenticationProviderBeanManagerConfigurer$InitializeAuthenticationProviderManagerConfigurer  INFO --> Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider : configure :  
+ 2026-07-24 23:26:55,401 : org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer  WARN --> Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR : configure :  
+ 2026-07-24 23:26:55,454 : org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration  WARN --> spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning : openEntityManagerInViewInterceptor :  
+ 2026-07-24 23:26:56,014 : org.springframework.boot.tomcat.TomcatWebServer  INFO --> Tomcat started on port 8080 (http) with context path '/' : start :  
+ 2026-07-24 23:26:56,022 : com.pj.secureEcom.SecureEcomApplication  INFO --> Started SecureEcomApplication in 5.141 seconds (process running for 5.708) : logStarted :  
+ 2026-07-24 23:27:06,864 : org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/]  INFO --> Initializing Spring DispatcherServlet 'dispatcherServlet' : log :  
+ 2026-07-24 23:27:06,865 : org.springframework.web.servlet.DispatcherServlet  INFO --> Initializing Servlet 'dispatcherServlet' : initServletBean :  
+ 2026-07-24 23:27:06,867 : org.springframework.web.servlet.DispatcherServlet  INFO --> Completed initialization in 2 ms : initServletBean :  
+ 2026-07-24 23:27:07,714 : com.pj.secureEcom.controller.UserController  INFO --> in users api : getAllUsers :  
+ 2026-07-24 23:27:07,714 : com.pj.secureEcom.service.UserService  INFO --> in getAllUsers method  : getAllUsers :  
+ 
